@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <!-- 1. Išorinis rėmelis su savo unikaliu ID -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/main_activity_1_TextInputLayout_1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="įveskite reikalingą informaciją!"
+        app:boxBackgroundColor="@color/design_default_color_secondary"
+        app:boxBackgroundMode="filled"
+        app:helperText="Įveskite tik skaičius"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <!-- 2. Vidinis įvesties laukas su ID, kurį kviečia MainActivity1.java -->
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/main_activity_1_TextInputEditText_1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:drawableStart="@drawable/baseline_phone_24"
+            android:drawableEnd="@drawable/baseline_phone_24"
+            android:inputType="numberDecimal"
+            android:maxLength="20"
+            android:maxLines="2"
+            android:text="Mano tekstas"
+            android:textSize="20sp" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- 3. Slenkantis tekstas tarp įvesties lauko ir mygtukų -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="12dp"
+        app:layout_constraintBottom_toTopOf="@id/flowButtons"
+        app:layout_constraintTop_toBottomOf="@id/main_activity_1_TextInputLayout_1">
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/main_activity_1_textView_1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/ilgas_tekstas"
+            android:textSize="16sp" />
+
+    </ScrollView>
+
+    <androidx.constraintlayout.helper.widget.Flow
+        android:id="@+id/flowButtons"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:constraint_referenced_ids="main_activity_1_button_1,main_activity_1_button_2,main_activity_1_button_3"
+        app:flow_horizontalGap="8dp"
+        app:flow_maxElementsWrap="2"
+        app:flow_wrapMode="aligned"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+    <Button
+        android:id="@+id/main_activity_1_button_1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Button 1" />
+
+    <Button
+        android:id="@+id/main_activity_1_button_2"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Button 2" />
+
+    <Button
+        android:id="@+id/main_activity_1_button_3"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Button 3" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

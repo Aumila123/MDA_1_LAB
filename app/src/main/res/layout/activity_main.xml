@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:stretchColumns="1">
+
+        <!-- 1 eilutė: Du TextView laukai su geltonu fonu -->
+        <TableRow>
+
+            <TextView
+                android:id="@+id/tvHeader1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="6dp"
+                android:layout_weight="1"
+                android:background="#CDDC39"
+                android:gravity="center"
+                android:padding="8dp"
+                android:text="Hello World!"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/tvHeader2"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="6dp"
+                android:layout_weight="1"
+                android:background="#CDDC39"
+                android:gravity="center"
+                android:padding="8dp"
+                android:text="Hello World!"
+                android:textSize="16sp" />
+        </TableRow>
+
+        <!-- 2 eilutė: Button 1 ir Button 2 -->
+        <TableRow>
+
+            <Button
+                android:id="@+id/main_activity_button_1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="6dp"
+                android:layout_weight="1"
+                android:text="Button 1"
+                android:textSize="18sp" />
+
+            <Button
+                android:id="@+id/main_activity_button_2"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="6dp"
+                android:layout_weight="1"
+                android:text="Button 2"
+                android:textSize="18sp" />
+        </TableRow>
+
+        <!-- 3 eilutė: Button 3 ir Button 4 -->
+        <TableRow>
+
+            <Button
+                android:id="@+id/main_activity_button_3"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="6dp"
+                android:layout_weight="1"
+                android:text="Button 3"
+                android:textSize="18sp" />
+
+            <Button
+                android:id="@+id/main_activity_button_4"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="6dp"
+                android:layout_weight="1"
+                android:text="Button 4"
+                android:textSize="18sp" />
+        </TableRow>
+
+        <!-- 4 eilutė: Button 5 ir Button 6 -->
+        <TableRow>
+
+            <Button
+                android:id="@+id/main_activity_button_5"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="6dp"
+                android:layout_weight="1"
+                android:text="Button 5"
+                android:textSize="18sp" />
+
+            <Button
+                android:id="@+id/main_activity_button_6"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="6dp"
+                android:layout_weight="1"
+                android:text="Button 6"
+                android:textSize="18sp" />
+        </TableRow>
+
+        <!-- 5 eilutė: Button 7 ir Button 8 -->
+        <TableRow>
+
+            <Button
+                android:id="@+id/main_activity_button_7"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="6dp"
+                android:layout_weight="1"
+                android:text="Button 7"
+                android:textSize="18sp" />
+
+            <Button
+                android:id="@+id/main_activity_button_8"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="6dp"
+                android:layout_weight="1"
+                android:text="Button 8"
+                android:textSize="18sp" />
+        </TableRow>
+
+    </TableLayout>
+</LinearLayout>
